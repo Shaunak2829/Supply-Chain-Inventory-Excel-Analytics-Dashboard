@@ -29,4 +29,4 @@ Excel · Power Query · Power Pivot · DAX · PivotTables & PivotCharts
 
 | Supply Chain Management | Inventory Analysis |
 |---|---|
-| ![Supply Chain Dashboard](./screenshots/supply_chain.png) | ![Inventory Dashboard](./screenshots/inventory_analysis.png) |
+| ![Supply Chain Dashboard](supply_chain.png) | ![Inventory Dashboard](inventory_analysis.png) |
